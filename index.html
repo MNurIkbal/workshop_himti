@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PT Bumi Sejahtera Abadi</title>
+  <link rel="icon" href="assets/img/logo.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+  <!-- Header (Logo kiri, Bahasa & Search kanan) -->
+  <div class="bg-white shadow-sm py-3">
+    <div class="container d-flex justify-content-between align-items-center">
+      <!-- Logo -->
+      <div class="d-flex align-items-center">
+        <img src="assets/img/logo.png" alt="Logo" class="header-logo">
+        <div>
+          <h5 class="mb-0 fw-bold">PT Bumi Sejahtera Abadi</h5>
+          <small>Konsisten Membangun Bangsa</small>
+        </div>
+      </div>
+
+      <!-- Right: Language + Search -->
+      <div class="d-flex align-items-center gap-3">
+        <!-- Language -->
+        <div class="dropdown">
+          <a class="btn btn-light dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+            <img src="https://flagcdn.com/w20/id.png" alt="ID"> Bahasa
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#"><img src="https://flagcdn.com/w20/id.png" alt="ID"> Indonesia</a></li>
+            <li><a class="dropdown-item" href="#"><img src="https://flagcdn.com/w20/us.png" alt="EN"> English</a></li>
+          </ul>
+        </div>
+
+        <!-- Search -->
+        <form class="d-none d-lg-block">
+          <input type="text" class="form-control search-box" placeholder="Search...">
+        </form>
+
+        <!-- Search icon for mobile -->
+        <button class="btn btn-light d-lg-none"><i class="bi bi-search"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation Menu (Sticky saat scroll) -->
+  <nav class="navbar warna navbar-expand-lg navbar-light bg-light shadow-sm sticky-top">
+    <div class="container">
+
+      <!-- Toggle Mobile -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Menu Navigasi -->
+      <div class="collapse navbar-collapse py-3" id="mainNavbar">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item">
+            <a class="nav-link text-white" href="index.html">Beranda</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="profile.html">Profil</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="galeri.html">Galeri</a>
+          </li>
+
+          <!-- Dropdown Berita -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-white" href="#" id="navbarDropdownBerita" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false">
+              Berita
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdownBerita">
+              <li><a class="dropdown-item" href="#">Artikel</a></li>
+              <li><a class="dropdown-item" href="#">Pengumuman</a></li>
+              <li><a class="dropdown-item" href="#">Event</a></li>
+            </ul>
+          </li>
+
+          <!-- Dropdown Layanan -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-white" href="#" id="navbarDropdownLayanan" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false">
+              Layanan
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdownLayanan">
+              <li><a class="dropdown-item" href="#">Jasa Eksplorasi</a></li>
+              <li><a class="dropdown-item" href="#">Pengolahan Batu Bara</a></li>
+              <li><a class="dropdown-item" href="#">Distribusi & Logistik</a></li>
+            </ul>
+          </li>
+
+          <!-- Proyek -->
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#">Proyek</a>
+          </li>
+
+          <!-- Karir -->
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#">Karir</a>
+          </li>
+
+          <!-- Kontak -->
+          <li class="nav-item">
+            <a class="nav-link text-white" href="kontak.html">Kontak</a>
+          </li>
+        </ul>
+
+      </div>
+    </div>
+  </nav>
+
+  <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+        aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+        aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+        aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="assets/img/slider1.jpg" class="d-block w-100" alt="Tambang Batu Bara"
+          style="height: 600px; filter: brightness(60%);">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>PT Bumi Sejahtera Abadi</h5>
+          <p>Perusahaan tambang batu bara terpercaya dengan komitmen terhadap lingkungan dan pembangunan berkelanjutan.
+          </p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="assets/img/slider2.jpg" class="d-block w-100" alt="Proyek Tambang"
+          style="height: 600px; filter: brightness(60%);">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Eksplorasi & Produksi</h5>
+          <p>Kami mengedepankan teknologi modern dalam setiap tahap eksplorasi hingga distribusi energi.</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="assets/img/slider3.jpg" class="d-block w-100" alt="Energi Batu Bara"
+          style="height: 600px; filter: brightness(60%);">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Mitra Energi Masa Depan</h5>
+          <p>Bersama membangun negeri dengan energi yang handal, aman, dan berkelanjutan.</p>
+        </div>
+      </div>
+    </div>
+
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+
+  <div class="container my-5">
+    <h2 class="section-title">Artikel Pilihan</h2>
+
+    <div class="row g-4">
+      <!-- Kiri -->
+      <div class="col-md-3">
+        <div class="card-article">
+          <img src="assets/img/artikel1.avif" alt="">
+          <div class="card-body p-2">
+            <span class="badge-custom">Perusahaan</span>
+            <h5>PT Bumi Sejahtera Abadi Resmikan Tambang Baru di Kalimantan</h5>
+            <p>Senin, 18 Agustus 2025</p>
+          </div>
+        </div>
+
+        <div class="card-article mt-3">
+          <img src="assets/img/artikel2.jpg" alt="">
+          <div class="card-body p-2">
+            <span class="badge-custom">CSR</span>
+            <h5>Beasiswa untuk Anak Karyawan dan Warga Sekitar Tambang</h5>
+            <p>Senin, 18 Agustus 2025</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tengah -->
+      <div class="col-md-6">
+        <div class="card-article main-article">
+          <img src="assets/img/artikel6.jpg" alt="" style="height: 350px;">
+          <div class="card-body p-2">
+            <span class="badge-custom">Lingkungan</span>
+            <h3>Komitmen Reklamasi PT Bumi Sejahtera Abadi: Hijaukan Lahan Bekas Tambang</h3>
+            <p>Perusahaan terus berupaya menjaga keseimbangan antara produksi energi dengan kelestarian alam. Program
+              reklamasi dan penghijauan dilakukan di area tambang untuk memastikan keberlanjutan lingkungan hidup
+              sekaligus memberikan manfaat bagi masyarakat sekitar.</p>
+            <p>Perusahaan terus berupaya menjaga keseimbangan antara produksi energi dengan kelestarian alam. Program
+              reklamasi dan penghijauan dilakukan di area tambang untuk memastikan keberlanjutan lingkungan hidup
+              sekaligus memberikan manfaat bagi masyarakat sekitar.</p>
+            <small>Senin, 18 Agustus 2025</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kanan -->
+      <div class="col-md-3">
+        <div class="card-article">
+          <img src="assets/img/artikel4.jpg" class="img-respon" alt="">
+          <div class="card-body p-2">
+            <span class="badge-custom">Energi</span>
+            <h5>PT Bumi Sejahtera Abadi Tingkatkan Produksi untuk Pasokan Listrik Nasional</h5>
+            <p>Senin, 18 Agustus 2025</p>
+          </div>
+        </div>
+
+        <div class="card-article mt-3">
+          <img src="assets/img/artikel5.jpg" alt="">
+          <div class="card-body p-2">
+            <span class="badge-custom">Nasional</span>
+            <h5>Kontribusi Batu Bara dalam Mendukung Pertumbuhan Ekonomi Indonesia</h5>
+            <p>Minggu, 17 Agustus 2025</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="container my-4">
+    <div class="row">
+      <!-- Artikel 1 -->
+      <div class="col-md-4 mb-3">
+        <div class="d-flex p-3">
+          <img src="assets/img/artikel7.jpg" class="rounded me-3" alt="Artikel 1" width="120">
+          <div>
+            <span class="badge bg-primary mb-2">Perusahaan</span>
+            <h6 class="fw-bold mb-1">
+              PT Bumi Sejahtera Abadi Resmikan Tambang Baru di Kalimantan
+            </h6>
+            <small class="text-muted">Senin, 18 Agustus 2025</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Artikel 2 -->
+      <div class="col-md-4 mb-3">
+        <div class="d-flex p-3">
+          <img src="assets/img/artikel9.jpg" class="rounded me-3" alt="Artikel 2" width="120">
+          <div>
+            <span class="badge bg-info mb-2">Lingkungan</span>
+            <h6 class="fw-bold mb-1">
+              Komitmen PT Bumi Sejahtera Abadi dalam Program Reklamasi Lahan Bekas Tambang
+            </h6>
+            <small class="text-muted">Senin, 18 Agustus 2025</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Artikel 3 -->
+      <div class="col-md-4 mb-3">
+        <div class="d-flex p-3">
+          <img src="assets/img/artikel3.png" class="rounded me-3" alt="Artikel 3" width="120">
+          <div>
+            <span class="badge bg-success mb-2">CSR</span>
+            <h6 class="fw-bold mb-1">
+              PT Bumi Sejahtera Abadi Salurkan Beasiswa untuk Anak Karyawan dan Warga Sekitar
+            </h6>
+            <small class="text-muted">Senin, 18 Agustus 2025</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="container">
+    <h2>Infografis</h2>
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src="assets/img/info1.jpg" style="width: 100%;height: auto;object-fit: cover;"
+            alt="Video 1"></div>
+        <div class="swiper-slide"><img src="assets/img/info1.jpg" style="width: 100%;height: auto;object-fit: cover;"
+            alt="Video 1"></div>
+        <div class="swiper-slide"><img src="assets/img/info1.jpg" style="width: 100%;height: auto;object-fit: cover;"
+            alt="Video 1"></div>
+        <div class="swiper-slide"><img src="assets/img/info1.jpg" style="width: 100%;height: auto;object-fit: cover;"
+            alt="Video 1"></div>
+        <div class="swiper-slide"><img src="assets/img/info1.jpg" style="width: 100%;height: auto;object-fit: cover;"
+            alt="Video 1"></div>
+        <div class="swiper-slide"><img src="assets/img/info1.jpg" style="width: 100%;height: auto;object-fit: cover;"
+            alt="Video 1"></div>
+      </div>
+
+      <!-- Pagination + Navigation -->
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+
+  </div>
+
+
+
+
+
+  <div class="container my-5">
+    <div class="row">
+      <!-- Terkini -->
+      <div class="col-md-8">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <h3 class="fw-bold">Terkini</h3>
+          <a href="#" class="text-primary fw-semibold">Lihat Semua</a>
+        </div>
+        <div class="row g-3 border-top pt-3">
+
+          <!-- Item berita 1 -->
+          <div class="col-md-6 d-flex">
+            <img src="assets/img/berita1.jpeg" class="rounded me-3" alt=""
+              style="width: 80px;height: 80px; object-fit: cover;">
+            <div>
+              <span class="badge bg-success mb-1">Perusahaan</span>
+              <h6 class="fw-semibold">PT Bumi Sejahtera Abadi Buka Area Tambang Baru di Kalimantan Timur</h6>
+              <small class="text-muted">Senin, 18 Agustus 2025</small>
+            </div>
+          </div>
+
+          <!-- Item berita 2 -->
+          <div class="col-md-6 d-flex">
+            <img src="assets/img/berita2.jpg" class="rounded me-3" alt=""
+              style="width: 80px;height: 80px; object-fit: cover;">
+            <div>
+              <span class="badge bg-warning mb-1">Lingkungan</span>
+              <h6 class="fw-semibold">Komitmen Reklamasi: 5000 Pohon Ditanam di Area Bekas Tambang</h6>
+              <small class="text-muted">Senin, 18 Agustus 2025</small>
+            </div>
+          </div>
+
+          <!-- Item berita 3 -->
+          <div class="col-md-6 d-flex">
+            <img src="assets/img/berita3.webp" class="rounded me-3" alt=""
+              style="width: 80px;height: 80px; object-fit: cover;">
+            <div>
+              <span class="badge bg-info mb-1">CSR</span>
+              <h6 class="fw-semibold">PT BSA Salurkan Beasiswa untuk Anak Warga Sekitar Tambang</h6>
+              <small class="text-muted">Minggu, 17 Agustus 2025</small>
+            </div>
+          </div>
+
+          <!-- Item berita 4 -->
+          <div class="col-md-6 d-flex">
+            <img src="assets/img/berita4.jpeg" class="rounded me-3" alt=""
+              style="width: 80px;height: 80px; object-fit: cover;">
+            <div>
+              <span class="badge bg-primary mb-1">Energi</span>
+              <h6 class="fw-semibold">Produksi Batu Bara Naik 15% untuk Pasokan Listrik Nasional</h6>
+              <small class="text-muted">Minggu, 17 Agustus 2025</small>
+            </div>
+          </div>
+
+          <!-- Item berita 5 -->
+          <div class="col-md-6 d-flex">
+            <img src="assets/img/berita5.webp" class="rounded me-3" alt=""
+              style="width: 80px;height: 80px; object-fit: cover;">
+            <div>
+              <span class="badge bg-danger mb-1">Keselamatan</span>
+              <h6 class="fw-semibold">PT BSA Terapkan Teknologi AI untuk Tingkatkan Keamanan Kerja Tambang</h6>
+              <small class="text-muted">Sabtu, 16 Agustus 2025</small>
+            </div>
+          </div>
+
+          <!-- Item berita 6 -->
+          <div class="col-md-6 d-flex">
+            <img src="assets/img/berita6.jpg" class="rounded me-3" alt=""
+              style="width: 80px;height: 80px; object-fit: cover;">
+            <div>
+              <span class="badge bg-secondary mb-1">Ekspor</span>
+              <h6 class="fw-semibold">PT BSA Tingkatkan Ekspor Batu Bara ke Asia Tenggara</h6>
+              <small class="text-muted">Sabtu, 16 Agustus 2025</small>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+
+
+      <!-- Terpopuler -->
+      <div class="col-md-4">
+        <h3 class="fw-bold mb-3">Terpopuler</h3>
+        <ol class="list-unstyled pop-list">
+          <li>
+            <span class="num">1</span>
+            <p>PT BSA Buka Tambang Baru di Kalimantan Timur</p>
+          </li>
+          <li>
+            <span class="num">2</span>
+            <p>Produksi Batu Bara Nasional Capai Rekor Tertinggi 2025</p>
+          </li>
+          <li>
+            <span class="num">3</span>
+            <p>Komitmen Hijau: Ribuan Pohon Ditanam di Area Reklamasi Tambang</p>
+          </li>
+          <li>
+            <span class="num">4</span>
+            <p>Teknologi AI Diterapkan untuk Tingkatkan Keselamatan Pekerja Tambang</p>
+          </li>
+          <li>
+            <span class="num">5</span>
+            <p>Ekspor Batu Bara Indonesia Meningkat 20% ke Asia Tenggara</p>
+          </li>
+          <li>
+            <span class="num">6</span>
+            <p>CSR: PT BSA Salurkan Beasiswa untuk Anak Warga Sekitar Tambang</p>
+          </li>
+          <li>
+            <span class="num">7</span>
+            <p>Pemerintah Dukung Hilirisasi Batu Bara untuk Energi Bersih</p>
+          </li>
+          <li>
+            <span class="num">8</span>
+            <p>PT BSA Raih Penghargaan Keselamatan Kerja Tambang Nasional 2025</p>
+          </li>
+        </ol>
+      </div>
+
+    </div>
+  </div>
+
+
+
+  <div class="container my-5">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h3 class="fw-bold">Video</h3>
+      <a href="#" class="text-primary fw-semibold">Lihat Semua</a>
+    </div>
+
+    <div class="row g-4">
+      <!-- Video 1 -->
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <div class="ratio ratio-16x9">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/IxLHj6rMUb4?si=ksGf1cZfW7sBX7dS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>          </div>
+          <div class="card-body">
+            <h6 class="fw-semibold">
+              Silatnas FKUB, Menag Ajak Jadikan Agama Faktor Pemersatu, Bukan Pemecah
+            </h6>
+          </div>
+        </div>
+      </div>
+
+      <!-- Video 2 -->
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <div class="ratio ratio-16x9">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/IxLHj6rMUb4?si=ksGf1cZfW7sBX7dS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>          </div>
+          <div class="card-body">
+            <h6 class="fw-semibold">
+              Kick Off Cek Kesehatan Gratis Sekolah (CKG), Realisasi Janji Presiden Prabowo
+            </h6>
+          </div>
+        </div>
+      </div>
+
+      <!-- Video 3 -->
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <div class="ratio ratio-16x9">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/IxLHj6rMUb4?si=ksGf1cZfW7sBX7dS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>          </div>
+          <div class="card-body">
+            <h6 class="fw-semibold">
+              Sukses Haji 2025 dengan Formula 5BPH
+            </h6>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="text-center text-lg-start bg-body-tertiary text-muted" style="background-color: #FFCB08 !important;">
+    <!-- Copyright -->
+    <div class="text-center p-4">
+      <b>
+        © 2025 Copyright: PT. Bumi Sejahtera Abadi
+
+      </b>
+    </div>
+    <!-- Copyright -->
+  </footer>
+  <!-- Footer -->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
